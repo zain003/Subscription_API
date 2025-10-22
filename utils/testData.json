@@ -1,0 +1,15 @@
+{
+  "name": "Test Subscription",
+  "price": 10,
+  "currency": "USD",
+  "frequency": "monthly",
+  "category": "Entertainment",
+  "status": "active",
+  "startDate": "2025-07-01T00:00:00.000Z",
+  "renewalDate": "2025-07-20T00:00:00.000Z",
+  "PaymentMethod": "credit_card"
+}
+{"name": "FAST NUCES ISLAMABAD",
+  "email": "i222624@nu.edu.pk",
+    "password": "secure123"
+  }
